@@ -1,0 +1,11 @@
+TransactionID,CustomerID,Amount,TransactionType,AccountBalance
+1,C001,500,Debit,15000
+2,C002,2000,Credit,30000
+3,C001,1500,Debit,13500
+4,C003,300,Debit,8000
+5,C002,5000,Debit,25000
+6,C004,12000,Debit,40000
+7,C001,700,Credit,14200
+8,C003,2000,Credit,10000
+9,C004,8000,Debit,32000
+10,C002,1200,Debit,23800
